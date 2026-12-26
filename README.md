@@ -2,7 +2,8 @@
 
 A small browser-based mini CTF teaching classic web-security concepts — no AI, no prompt injection.
 
-![Web Mini CTF gameplay](assets/screenshots/gameplay.png)
+![Web Mini CTF gameplay](<img width="814" height="5464" alt="image" src="https://github.com/user-attachments/assets/49e59d23-e361-42fb-883e-26d5d0c7f5e2" />
+)
 
 ## Play
 
@@ -13,3 +14,34 @@ Local:
 ```bash
 python -m http.server 8000
 # then open http://localhost:8000
+
+web-mini-ctf/
+├── index.html                      # Single-page app shell
+├── robots.txt                      # Decoy hint for challenge 01
+├── LICENSE                         # MIT
+├── README.md
+├── .gitignore
+├── css/
+│   └── style.css                   # Dark terminal-style theme
+├── js/
+│   ├── app.js                      # Card renderer, progress, flag submit
+│   ├── sha256.js                   # Dependency-free SHA-256 + self-test
+│   ├── flags.js                    # SHA-256 hashes of the 6 flags (no plaintext)
+│   └── challenges/
+│       ├── 01-view-source.js       # Information disclosure
+│       ├── 02-decode-chain.js      # Base64 → ROT13 → Hex
+│       ├── 03-client-gate.js       # Client-side auth bypass
+│       ├── 04-cookie-monster.js    # Cookie tampering
+│       ├── 05-sql-puzzle.js        # Simulated SQLi
+│       └── 06-jwt-none.js          # Simulated JWT alg:none
+├── assets/
+│   └── screenshots/
+│       └── gameplay.png            # Add your own screenshot here
+└── docs/
+    └── writeups/
+        ├── 01-view-source.md
+        ├── 02-decode-chain.md
+        ├── 03-client-gate.md
+        ├── 04-cookie-monster.md
+        ├── 05-sql-puzzle.md
+        └── 06-jwt-none.md
