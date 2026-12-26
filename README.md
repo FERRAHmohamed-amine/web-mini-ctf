@@ -1,8 +1,6 @@
 # web-mini-ctf — A browser-based mini CTF that teaches classic web security through six safe, simulated challenges.
 
-**Live demo:** `https://<username>.github.io/web-mini-ctf/`
-
-<!-- TODO: Replace <username> above and in the Deployment section with your GitHub username after enabling GitHub Pages. -->
+**Live demo:** `https://ferrahmohamed-amine.github.io/web-mini-ctf/`
 
 **Screenshot:**
 
