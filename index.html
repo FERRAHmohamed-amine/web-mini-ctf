@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Web Mini CTF — six browser-based challenges that teach classic web security concepts with safe, simulated vulnerabilities.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0d1117">
+  <title>Web Mini CTF — Learn Web Security in Your Browser</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1117'/%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='none' stroke='%2330363d' stroke-width='2'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%233fb950'%3E%26gt;_%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#challenges">Skip to challenges</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">&gt;_</div>
+        <div class="brand-copy">
+          <p class="brand-kicker">// browser security playground</p>
+          <h1>Web Mini CTF</h1>
+          <p class="subtitle">Six classic web-security lessons, safely simulated in your browser. Read the code, think like an attacker, and capture the flags.</p>
+        </div>
+      </div>
+
+      <section class="progress-panel" id="progress-panel" aria-label="Your progress">
+        <div class="progress-top">
+          <span class="progress-label" id="progress-text">0 / 6 solved</span>
+          <span class="progress-percent" id="progress-percent">0%</span>
+        </div>
+        <div class="progress-track" id="progress-track" role="progressbar" aria-label="Challenges solved" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" aria-valuetext="0 of 6 challenges solved">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <div class="progress-bottom">
+          <span class="progress-note">Progress stays in this browser.</span>
+          <button type="button" class="btn btn-ghost btn-small" id="reset-progress">Reset progress</button>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main class="page-shell" id="main">
+    <section class="scoreboard" aria-labelledby="scoreboard-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">// mission board</p>
+          <h2 id="scoreboard-title">Scoreboard</h2>
+        </div>
+        <p class="scoreboard-summary" id="scoreboard-summary">0 of 6 flags captured</p>
+      </div>
+      <ol class="scoreboard-list" id="scoreboard-list"></ol>
+    </section>
+
+    <noscript>
+      <div class="noscript-banner">JavaScript is required to run these challenges. Please enable JavaScript and reload the page.</div>
+    </noscript>
+
+    <section class="challenges-section" aria-labelledby="challenges-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">// challenges</p>
+          <h2 id="challenges-title">Six small puzzles. Six big lessons.</h2>
+        </div>
+        <p class="section-note">Open your browser&rsquo;s developer tools. Flags look like <code>CTF{...}</code> &mdash; find one, then submit it below its challenge.</p>
+      </div>
+
+      <!-- challenge-container:start -->
+      <!-- TODO(dev): remove staging flag before launch — CTF{v13w_s0urc3_1s_fun} -->
+      <div id="challenges" class="challenges-grid"></div>
+      <!-- challenge-container:end -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Web Mini CTF</strong> &middot; Educational use only &mdash; every vulnerability here is simulated in JavaScript.</p>
+    <p class="footer-meta">No backend &middot; No tracking &middot; No network calls</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+  <script src="js/sha256.js"></script>
+  <script src="js/flags.js"></script>
+  <script src="js/challenges/01-view-source.js"></script>
+  <script src="js/challenges/02-decode-chain.js"></script>
+  <script src="js/challenges/03-client-gate.js"></script>
+  <script src="js/challenges/04-cookie-monster.js"></script>
+  <script src="js/challenges/05-sql-puzzle.js"></script>
+  <script src="js/challenges/06-jwt-none.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

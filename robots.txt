@@ -1,0 +1,3 @@
+# Decoy: /secret/ is a fake path — nothing here, look at the source.
+User-agent: *
+Disallow: /secret/
