@@ -2,7 +2,7 @@
 
 A small browser-based mini CTF teaching classic web-security concepts — no AI, no prompt injection.
 
-![Web Mini CTF gameplay](<img width="814" height="5464" alt="image" src="https://github.com/user-attachments/assets/49e59d23-e361-42fb-883e-26d5d0c7f5e2" />
+![Web Mini CTF gameplay](<img width="814" height="5464" alt="ferrahmohamed-amine github io_web-mini-ctf_" src="https://github.com/user-attachments/assets/bdfe6868-3b2a-44e5-ba8b-131b28e2128f" />
 )
 
 ## Play
